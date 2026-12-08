@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: white; color: #14293c; font: 14px/1.46 "Segoe UI",system-ui,sans-serif; }
+.checkout { padding: 14px; background: white; }
+h1 { margin: 0; font-size: 1.35rem; }
+.hint { color: #394d61; margin: 8px 0 12px; font-size: 14px; }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+button,.button { background: #254a73; border: 0; border-radius: 5px; padding: 7px 9px; font: inherit; color: #fff; }
+a { color: #194c79; }
+:focus-visible { outline: 3px solid #995900; outline-offset: 3px; }
+#fees { color: #394d61; margin: 9px 0 0; }
+.candidate .checkout { min-width: 470px; }
+.candidate .hint { color: #9a9eaa; }
