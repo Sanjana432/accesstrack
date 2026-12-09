@@ -26,3 +26,5 @@ node app.mjs diff accesstrack-capture.json
 - The contrast check uses computed sRGB foreground and opaque ancestor background colors. It applies the 4.5:1 normal-text and 3:1 large-text thresholds. Unsupported paints are marked as skipped. [W3C contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 The fixtures are local, controlled components and scripts inside their frames are disabled. The measurements cover these three checks and annotated targets. They do not constitute a site-wide accessibility audit.
+
+[Engineering walkthrough](ENGINEERING.md) covers a reproducible comparison, the expected evidence, and the model boundary.
